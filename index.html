@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            Irfan | Developer Portfolio
+        </title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="responsive.css" />
+
+    </head>
+
+    <body>
+        <header>
+            <nav >
+                <div class="hamburger" onclick="toggleMenu()">☰</div>
+                <h1>IRFAN</h1>
+                <ul id="nav-links" >
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="hero fade-in">
+            <div class="hero-content">
+                <div class="profile-pic">
+                    <img>
+
+                </div>
+            </div>
+            <div>
+                <h1> Hi I'm Irfan Ahmed👋 </h1>
+                <p>
+                    A creative Developer
+                </p>
+                <a href="contact.html">
+                    <button>
+                        Hire Me
+                    </button>
+                </a>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2> My Skill </h2>
+            <div class="skill">
+                <span> Java Script</span>
+                <span> C#</span>
+                <span> C++</span>
+                <span> Unity</span>
+                <span> Web Security</span>
+            </div>
+        </section>
+
+        <section class="section fade-in">
+            <h2>
+                What I Can Do
+            </h2>
+            <ul class="services">
+                <li> 🌐 Web page design</li>
+                <li> 🔐 Web Security</li>
+                <li> </> Programming</li>
+                <li> 🎨 Graphics design</li>
+                <li> 🎮 Game Development</li>
+
+            </ul>
+
+        </section>
+
+        <section class="cta fade-in">
+            <h2>Let's build Something Together</h2>
+            <p>Need a website or programming help? I'm ready to help!</p>
+            <a href="contact.html"><button> Contact Me </button></a>
+
+        </section>
+
+        <script>
+           function toggleMenu() {
+            document.getElementById("nav-links").classList.toggle("show");            
+           }
+
+        </script>
+
+        
+
+    </body>
+
+    
+
+</html>

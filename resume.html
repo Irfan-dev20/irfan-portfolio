@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            RESUME
+        </title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="responsive.css" />
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div class="hamburger" onclick="toggleMenu()">☰</div>
+                <a href="index.html"><h1>IRFAN</h1></a>
+                <ul id="nav-links" >
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="section">
+            <div class="resume-header">
+                <h2>My Resume</h2>
+                <a href="CV.pdf" class="down-btn" download="">
+                    Download CV
+                </a>
+            </div>
+
+        </section>
+        
+        <script>
+            function toggleMenu() {
+            document.getElementById("nav-links").classList.toggle("show");            
+             }
+        </script>
+
+    </body>
+
+
+
+
+
+
+</html>

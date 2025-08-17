@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            CONTACT
+        </title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="responsive.css" />
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div class="hamburger" onclick="toggleMenu()">☰</div>
+                <a href="index.html"><h1>IRFAN</h1></a>
+                <ul id="nav-links">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="section fade-in contact-selection">
+            <h1>
+                Get in Touch
+            </h1>
+            <form class="form" action="https://formspree.io/f/xkgzpjkd" method="post">
+                <div class="group">
+                    <input type="text" id="name" name="name" placeholder="Enter Your Full Name">
+                </div>
+
+                <div class="group">
+                    <input type="email" id="email" name="email" placeholder="Enter Your Email">
+                </div>
+
+                <div class="group">
+                    <textarea id="message" name="message" rows="6" placeholder="Type Your Message" required></textarea>
+
+                </div>
+                <button type="submit"> Send Message</button>
+
+            </form>
+            <div class="whatsapp">
+                <p>Or<br> message me directly on WhatsApp</p>
+                <a href="https://wa.me/8801999438917"><button class="w-button"> WhatsApp</button></a>
+        
+            </div>
+
+        </section>
+
+        <script>
+             function toggleMenu() {
+               document.getElementById("nav-links").classList.toggle("show");            
+                   }
+        </script>
+
+
+
+    </body>
+
+
+
+
+
+
+</html>

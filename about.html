@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            ABOUT
+        </title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="responsive.css" />
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div class="hamburger" onclick="toggleMenu()">☰</div>
+                <a href="index.html"><h1>IRFAN</h1></a>
+                <ul id="nav-links">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="section fade-in">
+            <h1>
+                About Me!
+            </h1>
+            <p>Hello! I'm <strong>Irfan Ahmed.</strong><br><br> I'm a student<br> A curious soul fueled by code , creativity and a passion for learning new things.
+             <br>Currently I'm a <strong>Computer Science & Engineering student</strong> . Growing my skills in C++, JavaScript, web security, and design tools like Photoshop and Illustrator.<br>Also exploring new things.
+             Whether I’m sketching on paper or scripting on screen, I love turning ideas into reality.<br> My journey is just getting started  driven by the dream to master the IT world and build a life doing what I truly enjoy.
+
+            </p>
+        </section>
+        
+        <script>
+           function toggleMenu() {
+            document.getElementById("nav-links").classList.toggle("show");            
+           }
+
+        </script>
+    </body>
+
+
+
+</html>

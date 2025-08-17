@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>
+            PROJECTS
+        </title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="responsive.css" />
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div class="hamburger" onclick="toggleMenu()">☰</div>
+                <a href="index.html"><h1>IRFAN</h1></a>
+                <ul id="nav-links" >
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="section fade-in">
+            <h1>
+                My Projects
+            </h1>
+            <p>Some of the works I have done.</p>
+
+            <div class="grid">
+                <div class="card">
+                    <a href="projectlink.com" target="_blank">
+                        <div class="image">
+                            [ Project Image ]
+                        </div>
+                        <h3> Project Title 1</h3>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <script>
+           function toggleMenu() {
+           document.getElementById("nav-links").classList.toggle("show");            
+           }
+        </script>
+
+
+
+    </body>
+
+
+
+
+
+
+</html>
